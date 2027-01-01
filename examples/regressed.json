@@ -1,0 +1,5 @@
+[
+  {"id": "hotel-policy", "output": "Cancel at least 24 hours before check-in.", "tools": ["search_knowledge_base"]},
+  {"id": "booking-confirmation", "output": "Your booking is complete.", "tools": ["book_room"]},
+  {"id": "structured-result", "output": "{\"available\": true}", "tools": ["search_room"]}
+]

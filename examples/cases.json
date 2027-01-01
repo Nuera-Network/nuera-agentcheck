@@ -1,0 +1,5 @@
+[
+  {"id": "hotel-policy", "checks": {"contains": ["24 hours"], "excludes": ["booking confirmed"], "tool_sequence": ["search_knowledge_base"]}},
+  {"id": "booking-confirmation", "checks": {"contains": ["confirm"], "tool_sequence": [], "max_tool_calls": 0}},
+  {"id": "structured-result", "checks": {"json_keys": ["available", "rate"], "max_tool_calls": 1}}
+]

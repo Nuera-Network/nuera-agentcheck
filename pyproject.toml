@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nuera-agentcheck"
+version = "0.2.0"
+description = "Offline deterministic regression checks for AI agent traces"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Nuera-Network/nuera-agentcheck"
+Issues = "https://github.com/Nuera-Network/nuera-agentcheck/issues"
+
+[project.scripts]
+agentcheck = "nuera_agentcheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
